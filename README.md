@@ -3,7 +3,7 @@
 Handwritten character classification on the [EMNIST Balanced](https://www.nist.gov/itl/products-and-services/emnist-dataset) dataset. We compared three CNN architectures on 12 selected character classes chosen specifically for their visual similarity — to test where each model breaks down.
 
 **Authors:** Zahra Mohammadinezhad, Farzaneh Mohseni
-**Course:** MSc Language Technologies and Digital Humanities, University of Turin
+**Course:** Technologies for Multimodal data Representation and Archives,MSc Language Technologies and Digital Humanities, University of Turin
 
 ---
 
